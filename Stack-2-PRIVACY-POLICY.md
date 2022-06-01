@@ -24,9 +24,6 @@ The third-party partners that we will share the data with are:
 
 GameAnalytics
 Facebook Analytics
-Adjust
-Voodoo
-
 
 Data deletion requests
 To delete user data collected by our mobile applications, please reach out to: 
@@ -42,10 +39,3 @@ Facebook Analytics:
 email: none, please refer to the privacy policy
 privacy policy: https://www.facebook.com/policy.php
 
-Adjust:
-email: privacy@adjust.com 
-privacy policy: https://www.adjust.com/terms/privacy-policy/ 
-
-Voodoo:
-Voodoo does not collect any of your personal data and only provides an SDK package to retrieve the data collected by the above-mentioned partners. You can still contact them to request the deletion of their access to the partners’ interfaces.
-email: dpo@voodoo.io
